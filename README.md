@@ -58,7 +58,7 @@ If you don't want to compile the code yourself, you can download the ready-to-fl
 
 ### Initial Wi-Fi & MQTT Configuration
 1. Power on the ESP and the LED Matrix.
-2. On your phone or computer, connect to the new Wi-Fi network called **`VibeMatrix-AP`** (Password: `komisch...`).
+2. On your phone or computer, connect to the new Wi-Fi network called **`VibeMatrix-AP`** (Password: `vibe`).
 3. A Captive Portal will pop up. Enter your home Wi-Fi credentials and your MQTT Broker details (IP, Port, Username, Password).
 4. Click Save. The ESP will reboot, connect to your home network, and instantly appear in Home Assistant!
 
